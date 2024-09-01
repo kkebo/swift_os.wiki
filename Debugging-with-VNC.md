@@ -12,7 +12,7 @@ How to use on Fedora Asahi Remix 40:
         1. `sudo make install`
 1. Run QEMU
     1. Change the current directory to swift_os
-    1. Modify `Makefile`
+    1. Modify `Makefile` (or you can use SSH port forwarding using a SSH client app (e.g. [Blink Shell](https://docs.blink.sh/basics/tips-and-tricks#ssh-port-forwarding-from-remote-machine-to-ipad)))
         ```diff
         -       $(QEMU) -machine raspi4b -kernel $(IMG) -serial stdio
         +       $(QEMU) -machine raspi4b -kernel $(IMG) -serial stdio -display vnc=0.0.0.0:0
