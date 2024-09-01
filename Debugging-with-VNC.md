@@ -1,0 +1,21 @@
+How to use on Fedora Asahi Remix 40:
+
+1. Enable QEMU's VNC support
+    1. Install dependencies
+        - `sudo dnf install pixman-devel`
+    1. Build QEMU again with VNC enabled
+        1. Download [source code](https://www.qemu.org/)
+        1. `tar xvf <downloaded .tar.xz file>`
+        1. `cd <extracted directory>`
+        1. `./configure --enable-vnc`
+        1. `make -j8`
+        1. `sudo make install`
+1. Run QEMU
+    1. Change the current directory to swift_os
+    1. Modify `Makefile`
+        ```diff
+        -       $(QEMU) -machine raspi4b -kernel $(IMG) -serial stdio
+        +       $(QEMU) -machine raspi4b -kernel $(IMG) -serial stdio -display vnc=0.0.0.0:0
+        ```
+    1. Run `make run`
+1. Connect to `<IP address>:5900` from a VNC client (e.g. [Screens](https://apps.apple.com/us/app/screens-5-vnc-remote-desktop/id1663047912) or [RealVNC Viewer](https://apps.apple.com/us/app/realvnc-viewer-remote-desktop/id352019548))
