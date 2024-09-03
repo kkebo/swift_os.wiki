@@ -3,7 +3,7 @@ How to use on Fedora Asahi Remix 40:
 1. Enable QEMU's VNC support
     1. Install dependencies
         - Fedora 40: `sudo dnf install pixman-devel`
-        - Debian 12: `sudo apt install --no-install-recommends libpixman-1-dev`
+        - Debian 12: `sudo apt install --no-install-recommends ninja-build libglib2.0-dev flex bison libpixman-1-dev`
     1. Build QEMU again with VNC enabled
         1. Download [source code](https://www.qemu.org/)
         1. `tar xvf <downloaded .tar.xz file>`
