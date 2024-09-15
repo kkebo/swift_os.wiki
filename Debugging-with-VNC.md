@@ -9,7 +9,7 @@ How to use on Fedora Asahi Remix 40:
         1. `tar xvf <downloaded .tar.xz file>`
         1. `cd <extracted directory>`
         1. `./configure --enable-vnc`
-        1. `make -j8`
+        1. `make -j`
         1. `sudo make install`
 1. Run QEMU
     1. Change the current directory to swift_os
